@@ -1,0 +1,5 @@
+hypothesis,p_value,supported
+H1 Carry,0.0208,False
+H2 Trend,0.1174,False
+H3 Regime hedge,0.808,False
+H4 Value needs calm,0.5845,False
